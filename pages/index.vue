@@ -23,29 +23,24 @@
       </div>
 
       <div class="mt-16 max-w-5xl mx-auto px-6">
-        <img 
-          src="https://prostepsport.com/wp-content/uploads/2026/12/prostep-2-pair-1143x800.webp" 
-          alt="PROSTEP" 
-          class="w-full max-w-3xl mx-auto object-contain"
-          onerror="this.src='https://placehold.co/800x500/e5e7eb/1f2937?text=PROSTEP'"
-        />
+        <img src="/images/pair.webp" alt="PROSTEP" class="w-full max-w-3xl mx-auto object-contain" />
       </div>
     </section>
 
     <section class="py-20 bg-[#f5f5f7]">
       <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-3 gap-8">
         <div class="text-center">
-          <img src="https://prostepsport.com/wp-content/uploads/2026/12/CLIFF-1-1-800x800.jpg" alt="CLIFF" class="w-full h-64 object-contain mb-6" onerror="this.src='https://placehold.co/400x400/e5e7eb/1f2937?text=CLIFF'" />
+          <img src="/images/cliff1.jpg" alt="CLIFF" class="w-full h-64 object-contain mb-6" />
           <h3 class="text-2xl font-semibold mb-2">CLIFF</h3>
           <p class="text-gray-600">Built for endurance.</p>
         </div>
         <div class="text-center">
-          <img src="https://prostepsport.com/wp-content/uploads/2023/04/VENTO-5.jpg" alt="VENTO" class="w-full h-64 object-contain mb-6" onerror="this.src='https://placehold.co/400x400/e5e7eb/1f2937?text=VENTO'" />
+          <img src="/images/vento.jpg" alt="VENTO" class="w-full h-64 object-contain mb-6" />
           <h3 class="text-2xl font-semibold mb-2">VENTO</h3>
           <p class="text-gray-600">Engineered for speed.</p>
         </div>
         <div class="text-center">
-          <img src="https://prostepsport.com/wp-content/uploads/2026/12/prostep-1-top.webp" alt="PROSTEP" class="w-full h-64 object-contain mb-6" onerror="this.src='https://placehold.co/400x400/e5e7eb/1f2937?text=PROSTEP'" />
+          <img src="/images/hero.webp" alt="PROSTEP" class="w-full h-64 object-contain mb-6" />
           <h3 class="text-2xl font-semibold mb-2">Performance</h3>
           <p class="text-gray-600">Precision at scale.</p>
         </div>
