@@ -1,71 +1,72 @@
 <template>
-  <div class="min-h-screen bg-[#E8F4F8] text-gray-900 relative overflow-hidden">
-    <!-- Header -->
-    <header class="relative z-20 px-8 py-6 flex justify-between items-center">
-      <div class="text-2xl font-black tracking-tighter">PROSTEP</div>
-      <nav class="hidden md:flex gap-10 text-sm font-medium">
-        <NuxtLink to="/" class="hover:opacity-70">Men</NuxtLink>
-        <NuxtLink to="/" class="hover:opacity-70">Women</NuxtLink>
-        <NuxtLink to="/" class="hover:opacity-70">Collections</NuxtLink>
-      </nav>
-      <div class="w-8"></div>
+  <div class="min-h-screen bg-white text-[#1d1d1f]">
+    <!-- Navigation -->
+    <header class="sticky top-0 z-50 bg-white/80 backdrop-blur-md border-b border-gray-100">
+      <div class="max-w-6xl mx-auto px-6 h-12 flex items-center justify-between text-sm">
+        <NuxtLink to="/" class="font-semibold tracking-tight">PROSTEP</NuxtLink>
+        <nav class="hidden md:flex gap-8">
+          <NuxtLink to="/technology" class="hover:text-gray-500">Technology</NuxtLink>
+          <NuxtLink to="/partners" class="hover:text-gray-500">Partners</NuxtLink>
+          <NuxtLink to="/investment" class="hover:text-gray-500">Investment</NuxtLink>
+        </nav>
+        <NuxtLink to="/partners" class="text-[#0071e3] font-medium">Become a Partner</NuxtLink>
+      </div>
     </header>
 
-    <!-- Main Hero -->
-    <main class="relative min-h-[85vh] flex items-center">
-      <!-- Left vertical text -->
-      <div class="absolute left-8 top-1/2 -translate-y-1/2 hidden lg:block">
-        <div class="flex flex-col items-center gap-4">
-          <span class="text-sm font-semibold tracking-widest rotate-180" style="writing-mode: vertical-rl">Discover</span>
-          <div class="w-px h-16 bg-black"></div>
-          <span class="text-xs text-gray-500 rotate-180" style="writing-mode: vertical-rl">new</span>
+    <!-- Hero -->
+    <section class="pt-24 pb-16 text-center">
+      <div class="max-w-4xl mx-auto px-6">
+        <h1 class="text-5xl md:text-7xl font-semibold tracking-tight mb-4">Step Like a Pro.</h1>
+        <p class="text-xl md:text-2xl text-gray-600 mb-10">90 years of precision manufacturing.</p>
+        <div class="flex justify-center gap-4">
+          <NuxtLink to="/partners" class="bg-[#0071e3] text-white px-6 py-3 rounded-full text-sm font-medium">Partner with Us</NuxtLink>
+          <NuxtLink to="/technology" class="text-[#0071e3] px-6 py-3 text-sm font-medium">Learn more</NuxtLink>
         </div>
       </div>
 
-      <!-- Big Logo Text -->
-      <div class="absolute left-1/4 top-1/2 -translate-y-1/2 hidden xl:block">
-        <h1 class="text-[12rem] font-black leading-none text-white opacity-90 select-none">PRO</h1>
+      <div class="mt-16 max-w-5xl mx-auto px-6">
+        <img 
+          src="https://prostepsport.com/wp-content/uploads/2026/12/prostep-2-pair-1143x800.webp" 
+          alt="PROSTEP" 
+          class="w-full max-w-3xl mx-auto object-contain"
+        />
       </div>
+    </section>
 
-      <!-- Product Showcase -->
-      <div class="relative z-10 mx-auto flex items-center justify-center">
-        <div class="bg-[#0D7377] rounded-3xl p-8 md:p-12 relative">
-          <div class="absolute -top-6 left-8 text-white text-6xl font-black">01</div>
-          <img 
-            src="https://prostepsport.com/wp-content/uploads/2026/12/CLIFF-1-1-800x800.jpg" 
-            alt="PROSTEP Product" 
-            class="w-72 md:w-96 object-contain drop-shadow-2xl"
-          />
+    <!-- Feature Grid -->
+    <section class="py-20 bg-[#f5f5f7]">
+      <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-3 gap-8">
+        <div class="text-center">
+          <img src="https://prostepsport.com/wp-content/uploads/2026/12/CLIFF-1-1-800x800.jpg" alt="CLIFF" class="w-full h-64 object-contain mb-6" />
+          <h3 class="text-2xl font-semibold mb-2">CLIFF</h3>
+          <p class="text-gray-600">Built for endurance.</p>
+        </div>
+        <div class="text-center">
+          <img src="https://prostepsport.com/wp-content/uploads/2023/04/VENTO-5.jpg" alt="VENTO" class="w-full h-64 object-contain mb-6" />
+          <h3 class="text-2xl font-semibold mb-2">VENTO</h3>
+          <p class="text-gray-600">Engineered for speed.</p>
+        </div>
+        <div class="text-center">
+          <img src="https://prostepsport.com/wp-content/uploads/2026/12/prostep-1-top.webp" alt="PROSTEP" class="w-full h-64 object-contain mb-6" />
+          <h3 class="text-2xl font-semibold mb-2">Performance</h3>
+          <p class="text-gray-600">Precision at scale.</p>
         </div>
       </div>
+    </section>
 
-      <!-- Right numbered navigation -->
-      <div class="absolute right-8 top-1/2 -translate-y-1/2 hidden md:flex flex-col gap-6 items-center">
-        <div class="w-12 h-12 rounded-full border-2 border-black flex items-center justify-center font-bold">1</div>
-        <div class="text-2xl font-light text-gray-400">2</div>
-        <div class="text-2xl font-light text-gray-400">3</div>
-        <div class="text-2xl font-light text-gray-400">4</div>
-        <button class="mt-8 w-12 h-12 rounded-full bg-black text-white text-2xl flex items-center justify-center">+</button>
-      </div>
-    </main>
+    <!-- CTA -->
+    <section class="py-24 text-center">
+      <h2 class="text-4xl md:text-5xl font-semibold tracking-tight mb-6">Manufacturing you can trust.</h2>
+      <p class="text-xl text-gray-600 mb-10 max-w-2xl mx-auto">Three generations of expertise. Built for global brands and distributors.</p>
+      <NuxtLink to="/partners" class="bg-[#0071e3] text-white px-8 py-3 rounded-full text-sm font-medium">Start a partnership</NuxtLink>
+    </section>
 
-    <!-- Bottom bar -->
-    <div class="absolute bottom-6 left-8 flex items-center gap-4 text-sm">
-      <span class="text-gray-500">Available Colors</span>
-      <div class="flex gap-2">
-        <div class="w-4 h-4 rounded-full bg-red-500"></div>
-        <div class="w-4 h-4 rounded-full bg-purple-500"></div>
-        <div class="w-4 h-4 rounded-full bg-white border"></div>
-        <div class="w-4 h-4 rounded-full bg-blue-500"></div>
-      </div>
-    </div>
-
-    <div class="absolute bottom-6 right-8 flex gap-4 text-gray-400">
-      <span>f</span><span>ig</span><span>x</span>
-    </div>
+    <footer class="py-8 text-center text-xs text-gray-400 border-t">
+      <p>PROSTEP · Step Like a Pro</p>
+    </footer>
   </div>
 </template>
 
 <script setup>
-useHead({ title: 'PROSTEP – Discover' })
+useHead({ title: 'PROSTEP – Step Like a Pro' })
 </script>
