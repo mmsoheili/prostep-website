@@ -9,4 +9,8 @@ export default defineNuxtConfig({
       autoprefixer: {},
     },
   },
+  nitro: {
+    preset: 'netlify',
+  },
+  ssr: false, // static generation for simple deploy
 })
