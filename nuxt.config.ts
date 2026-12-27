@@ -8,7 +8,8 @@ export default defineNuxtConfig({
       autoprefixer: {},
     },
   },
+  ssr: false, // Disable SSR to avoid build errors on Netlify
   nitro: {
-    preset: 'netlify-static',
+    preset: 'static',
   },
 })
