@@ -20,7 +20,7 @@
           <NuxtLink to="/partners" class="bg-sky text-navy px-8 py-4 rounded-lg font-semibold text-lg inline-block">Partner with Us</NuxtLink>
         </div>
         <div>
-          <img src="/images/hero.webp" alt="PROSTEP Performance" class="rounded-2xl w-full object-cover" />
+          <img src="https://prostepsport.com/wp-content/uploads/2026/12/prostep-1-top.webp" alt="PROSTEP Performance" class="rounded-2xl w-full object-cover" loading="lazy" />
         </div>
       </div>
     </section>
@@ -30,21 +30,21 @@
         <h2 class="text-4xl font-bold text-center mb-12">Featured Products</h2>
         <div class="grid md:grid-cols-3 gap-8">
           <div class="bg-white rounded-xl shadow-sm overflow-hidden border">
-            <img src="/images/cliff1.jpg" alt="CLIFF 1" class="w-full h-64 object-cover" />
+            <img src="https://prostepsport.com/wp-content/uploads/2026/12/CLIFF-1-1-800x800.jpg" alt="CLIFF 1" class="w-full h-64 object-cover" loading="lazy" />
             <div class="p-6">
               <h3 class="font-bold text-xl text-navy">CLIFF 1</h3>
               <p class="text-gray-600 mt-2">High-performance outdoor model</p>
             </div>
           </div>
           <div class="bg-white rounded-xl shadow-sm overflow-hidden border">
-            <img src="/images/vento.jpg" alt="VENTO" class="w-full h-64 object-cover" />
+            <img src="https://prostepsport.com/wp-content/uploads/2023/04/VENTO-5.jpg" alt="VENTO" class="w-full h-64 object-cover" loading="lazy" />
             <div class="p-6">
               <h3 class="font-bold text-xl text-navy">VENTO</h3>
               <p class="text-gray-600 mt-2">Breathable running series</p>
             </div>
           </div>
           <div class="bg-white rounded-xl shadow-sm overflow-hidden border">
-            <img src="/images/pair.webp" alt="PROSTEP Pair" class="w-full h-64 object-cover" />
+            <img src="https://prostepsport.com/wp-content/uploads/2026/12/prostep-2-pair-1143x800.webp" alt="PROSTEP Pair" class="w-full h-64 object-cover" loading="lazy" />
             <div class="p-6">
               <h3 class="font-bold text-xl text-navy">Performance Pair</h3>
               <p class="text-gray-600 mt-2">Designed for scale and consistency</p>
@@ -54,18 +54,14 @@
       </div>
     </section>
 
-    <section class="py-16 bg-gray-50">
-      <div class="container mx-auto px-6 text-center">
-        <h2 class="text-4xl font-bold mb-6">Performance Technologies Built for Scale</h2>
-        <NuxtLink to="/technology" class="text-sky font-semibold text-lg">Explore Technology →</NuxtLink>
-      </div>
+    <section class="py-16 bg-gray-50 text-center">
+      <h2 class="text-4xl font-bold mb-6">Performance Technologies Built for Scale</h2>
+      <NuxtLink to="/technology" class="text-sky font-semibold text-lg">Explore Technology →</NuxtLink>
     </section>
 
-    <footer class="bg-gray-900 text-gray-400 py-12">
-      <div class="container mx-auto px-6 text-center">
-        <p class="text-white font-bold text-xl mb-2">PROSTEP</p>
-        <p>Step Like a Pro</p>
-      </div>
+    <footer class="bg-gray-900 text-gray-400 py-12 text-center">
+      <p class="text-white font-bold text-xl">PROSTEP</p>
+      <p>Step Like a Pro</p>
     </footer>
   </div>
 </template>
