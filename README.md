@@ -1,17 +1,16 @@
 # PROSTEP Website
 
-Global sports footwear brand website focused on B2B partnerships.
+Global B2B sports footwear brand website.
 
-Built with Nuxt 3/4 + Tailwind CSS.
+Built with Nuxt 3 + Tailwind CSS.
+
+**Live Site**: https://prostep-website.netlify.app
 
 ## Pages
 - Home
-- Partners (Become a Partner)
+- Partners
 - Investment
 - Technology
 
-## Setup
-```bash
-npm install
-npm run dev
-```
+## Deployment
+Connected to Netlify for continuous deployment from this repository.
